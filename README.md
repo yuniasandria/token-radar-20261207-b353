@@ -1,5 +1,9 @@
 # Token Radar v2 — Batch 353
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/yuniasandria/token-radar-20261207-b353/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/yuniasandria/token-radar-20261207-b353/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 Build the best token launch radar (make.fun `token-radar-01`).
 
 ## What changed vs radar-1 (v1: score 814,828, rank ~11,173 on 24 Nov)
@@ -40,3 +44,7 @@ Node 22, standard library only. No network. Two runs write identical bytes.
 - `dashboard/` — static page (index.html, app.css, app.js), no network.
 - `screenshots/` — the board, a protocol detail view, a filtered view (1440x800).
 - `vendor/makefun-board.ts` — the kit's dossier library, byte for byte.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=6cmdpsm5&utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
